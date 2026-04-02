@@ -1,0 +1,7 @@
+{
+  "name": "LoveBug Revision 1",
+  "description": "An AI-powered match-making app that finds your perfect match and plans the ideal first date with a fun, buggy twist.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
